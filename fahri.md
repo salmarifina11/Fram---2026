@@ -1,0 +1,5 @@
+- Nama Lengkap : Muhammad Fahri Firdaus
+- NIM : 123260097
+- Kelas : IF-C
+- Nama Kelompok : Fram
+- Hobi : Exploring fragrances, Menonton film, Spotify 24/7
