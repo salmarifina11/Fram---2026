@@ -1,0 +1,5 @@
+- Nama Lengkap : Muhammad Haris
+- NIM : 123260118
+- Kelas : IF-H
+- Nama Kelompok : Fram
+- Hobi : Mengaji dan Sholawatan
