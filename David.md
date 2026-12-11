@@ -1,0 +1,5 @@
+- Nama Lengkap : David Astrada Manalu
+- NIM : 123260085
+- Kelas : IF-B
+- Nama Kelompok : Fram
+- Hobi : Minecraft
