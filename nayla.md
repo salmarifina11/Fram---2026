@@ -1,0 +1,5 @@
+- Nama lengkap : Nayla Arsyika Zahra
+- NIM : 123260028
+- Kelas : IF-A
+- Nama Kelompok : Fram
+- Hobi : Traveling, mendengarkan musik
